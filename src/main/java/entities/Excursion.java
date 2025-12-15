@@ -42,6 +42,70 @@ public class Excursion {
     @JoinColumn(name = "vacation_id")
     private Vacation vacation;
 
+    public Set<CartItem> getCartItems() {
+        return cartItems;
+    }
+
+    public void setCartItems(Set<CartItem> cartItems) {
+        this.cartItems = cartItems;
+    }
+
+    public Vacation getVacation() {
+        return vacation;
+    }
+
+    public void setVacation(Vacation vacation) {
+        this.vacation = vacation;
+    }
+
+    public Date getLast_update() {
+        return last_update;
+    }
+
+    public void setLast_update(Date last_update) {
+        this.last_update = last_update;
+    }
+
+    public String getImage_URL() {
+        return image_URL;
+    }
+
+    public void setImage_URL(String image_URL) {
+        this.image_URL = image_URL;
+    }
+
+    public String getExcursion_title() {
+        return excursion_title;
+    }
+
+    public void setExcursion_title(String excursion_title) {
+        this.excursion_title = excursion_title;
+    }
+
+    public BigDecimal getExcusion_price() {
+        return excusion_price;
+    }
+
+    public void setExcusion_price(BigDecimal excusion_price) {
+        this.excusion_price = excusion_price;
+    }
+
+    public Date getCreate_date() {
+        return create_date;
+    }
+
+    public void setCreate_date(Date create_date) {
+        this.create_date = create_date;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
     @ManyToMany(mappedBy = "excursions")
     private Set<CartItem> cartItems;
 

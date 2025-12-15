@@ -20,6 +20,46 @@ public class Country {
     @Column(name = "country_id")
     private Long id;
 
+    public String getCountryName() {
+        return countryName;
+    }
+
+    public void setCountryName(String countryName) {
+        this.countryName = countryName;
+    }
+
+    public Long getId() {
+        return id;
+    }
+
+    public void setId(Long id) {
+        this.id = id;
+    }
+
+    public Date getCreate_date() {
+        return create_date;
+    }
+
+    public void setCreate_date(Date create_date) {
+        this.create_date = create_date;
+    }
+
+    public Date getLast_update() {
+        return last_update;
+    }
+
+    public void setLast_update(Date last_update) {
+        this.last_update = last_update;
+    }
+
+    public Set<Division> getDivisions() {
+        return divisions;
+    }
+
+    public void setDivisions(Set<Division> divisions) {
+        this.divisions = divisions;
+    }
+
     @Column(name = "country")
     private String countryName;
 
