@@ -35,10 +35,10 @@ public class Vacation {
     @UpdateTimestamp
     private Date last_update;
 
-    @Column(name = "travel_fare_price")
+    @Column(name = "travel_fare_price", nullable = false)
     private BigDecimal travel_price;
 
-    @Column(name = "vacation_title")
+    @Column(name = "vacation_title" , nullable = false)
     private String vacation_title;
 
     @OneToMany(cascade = CascadeType.ALL, mappedBy = "vacation")

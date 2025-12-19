@@ -20,17 +20,17 @@ public class Cart {
     @Column(name = "cart_id")
     private Long id;
 
-    @Column(name = "package_price")
+    @Column(name = "package_price", nullable = false)
     private BigDecimal package_price;
 
-    @Column(name = "party_size")
+    @Column(name = "party_size", nullable = false)
     private int party_size;
 
     @Enumerated(EnumType.STRING)
     @Column(name = "status")
     private StatusType status;
 
-    @Column(name = "order_tracking_number")
+    @Column(name = "order_tracking_number", nullable = false)
     private String orderTrackingNumber;
 
     @Column(name = "create_date")
