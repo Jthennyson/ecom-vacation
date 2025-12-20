@@ -26,7 +26,7 @@ public class Excursion {
     private Date create_date;
 
     @Column(name = "excursion_price")
-    private BigDecimal excusion_price;
+    private BigDecimal excursion_price;
 
     @Column(name = "excursion_title")
     private String excursion_title;
